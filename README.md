@@ -6,7 +6,7 @@ quiz that explains every answer.
 
 Built as Task 2 of the CodeAlpha Cyber Security internship.
 
-**Live page:** `https://YOUR-USERNAME.github.io/CodeAlpha_PhishingAwareness/`
+**Live page:** `https://OxMOoaZz-X.github.io/CodeAlpha_PhishingAwareness/`
 
 ## What is in here
 
